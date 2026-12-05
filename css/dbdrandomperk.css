@@ -116,10 +116,6 @@ h1:hover {
     min-width: 0;
 }
 
-.perk-card.slot-hidden {
-    display: none;
-}
-
 .perk-bg {
     width: 23vh;
     height: 23vh;
@@ -1245,10 +1241,6 @@ input[type=range] {
         margin: 0 auto !important;
         box-sizing: border-box !important;
         justify-items: center !important;
-    }
-
-    .perk-card:nth-child(odd):has(+ .slot-hidden) {
-        grid-column: 1 / -1;
     }
 
     .perk-card {
