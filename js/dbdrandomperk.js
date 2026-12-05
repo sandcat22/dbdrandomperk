@@ -25,7 +25,7 @@ const dbdBucket = {
     currentTierFilter: 'all',
     newPerksOnly: false,
     currentChosungFilter: [], // 다중 선택을 위해 빈 배열로 초기화
-    currentSpunPerks: [],
+    currentSpunPerks: Array(4).fill(null),
     isRandomKiller: false,
     selectedKillers: ['trapper'],
     spinTick: 0
@@ -222,7 +222,6 @@ function toggleMode() {
 }
 
 function updateInterface() {
-    updatePerkSlotVisibility();
     const wrapper = DOM.get('Wrapper');
     const h1 = DOM.get('headerTitle');
     const btn = DOM.get('btnSpin');
@@ -276,22 +275,21 @@ function resetSlots(forceAll = false) {
     animationContext.lastTimes = {};
     animationContext.currentItems = {};
     
-    if (forceAll) dbdBucket.currentSpunPerks = [];
-
     const slotCount = getPerkSlotCount();
-    for (let i = 1; i <= slotCount; i++) {
+    for (let i = 1; i <= 4; i++) {
         const card = DOM.get(`card${i}`);
-        if (forceAll && card) card.classList.remove('locked');
-        const isLocked = !forceAll && card && card.classList.contains('locked');
+        const isLocked = !forceAll && i <= slotCount && dbdBucket.currentSpunPerks[i - 1]
+            && card && card.classList.contains('locked');
         
         if (!isLocked) {
+            dbdBucket.currentSpunPerks[i - 1] = null;
             const el = DOM.getPerkElements(i);
             if (el.img) el.img.style.display = 'none';
             if (el.bg) el.bg.style.display = 'none';
             if (el.name) el.name.innerText = '';
             if (el.cat) el.cat.innerText = '';
             if (el.tierBox) el.tierBox.style.display = 'none';
-            if (el.card) el.card.classList.remove('selected', 'killer_perk', 'survivor_perk', 'spinning');
+            if (el.card) el.card.classList.remove('selected', 'killer_perk', 'survivor_perk', 'locked', 'spinning');
         }
     }
     
@@ -458,52 +456,22 @@ function getPerkSlotCount() {
     return count > 0 && count < 4 ? count : 4;
 }
 
-function updatePerkSlotVisibility() {
-    const slotCount = getPerkSlotCount();
-    for (let i = 1; i <= 4; i++) {
-        const card = DOM.get(`card${i}`);
-        const hidden = i > slotCount;
-        if (card) {
-            card.classList.toggle('slot-hidden', hidden);
-            if (hidden) card.classList.remove('locked', 'spinning');
-        }
-    }
-    if (dbdBucket.currentSpunPerks.length > slotCount) {
-        dbdBucket.currentSpunPerks.length = slotCount;
-    }
-}
-
 function hasNewPerks(data, categories) {
     return data.some(perk => categories.has(perk.category));
 }
 
-function selectPerksWithPriority(data, categories, needed, excludeNames, selectGeneralPerks) {
-    const available = data.filter(perk => !excludeNames.includes(perk.name));
-    const priority = [...new Map(available
-        .filter(perk => categories.has(perk.category))
+function selectPerksWithPriority(data, categories, needed, excludeNames) {
+    const priority = [...new Map(data
+        .filter(perk => categories.has(perk.category) && !excludeNames.includes(perk.name))
         .map(perk => [perk.name, perk])).values()];
-    const selected = shuffleArray(priority).slice(0, needed);
-    if (selected.length === needed) return selected;
-
-    const priorityNames = new Set(priority.map(perk => perk.name));
-    const general = [...new Map(available
-        .filter(perk => !priorityNames.has(perk.name))
-        .map(perk => [perk.name, perk])).values()];
-    selected.push(...selectGeneralPerks(general, needed - selected.length));
-    if (selected.length < needed) {
-        const selectedNames = new Set(selected.map(perk => perk.name));
-        const remaining = general.filter(perk => !selectedNames.has(perk.name));
-        selected.push(...shuffleArray(remaining).slice(0, needed - selected.length));
-    }
-    return selected;
+    return shuffleArray(priority).slice(0, needed);
 }
 
 function getRandomPerks(data, needed = 4, excludeNames = []) {
     if (dbdBucket.newPerksOnly) {
         const categories = getNewPerkCategories();
         if (hasNewPerks(data, categories)) {
-            return selectPerksWithPriority(data, categories, needed, excludeNames,
-                (pool, count) => selectFilteredPerks(pool, count, []));
+            return selectPerksWithPriority(data, categories, needed, excludeNames);
         }
     }
     return selectFilteredPerks(data, needed, excludeNames);
@@ -724,13 +692,14 @@ function startSequence() {
             alert(`해당 초성/조건에 맞는 퍽이 ${newPerks.length}개 뿐입니다.\n부족한 슬롯은 비워진 상태로 표시됩니다.`);
         }
 
-        for (const i of unlockedIndices) {
+        const spinningIndices = unlockedIndices.slice(0, newPerks.length);
+        for (const i of spinningIndices) {
             const card = DOM.get(`card${i}`);
             if (card) card.classList.add('spinning');
             startRAF(`p${i}`, 'perk', i);
         }
 
-        let nextSpunPerks = [];
+        const nextSpunPerks = Array(4).fill(null);
         let newPerkIdx = 0;
         for (let i = 0; i < slotCount; i++) {
             if (lockedIndices.includes(i)) {
@@ -747,15 +716,15 @@ function startSequence() {
 
         setTimeout(() => {
             if (speedVal === 0) { 
-                unlockedIndices.forEach(idx => stopPerk(idx, dbdBucket.currentSpunPerks[idx - 1], path));
+                spinningIndices.forEach(idx => stopPerk(idx, dbdBucket.currentSpunPerks[idx - 1], path));
                 finalize();
             } else { 
                 let currentStep = 0;
                 const stopSequentially = () => {
-                    let idx = unlockedIndices[currentStep];
+                    let idx = spinningIndices[currentStep];
                     stopPerk(idx, dbdBucket.currentSpunPerks[idx - 1], path);
                     currentStep++;
-                    if (currentStep >= unlockedIndices.length) { 
+                    if (currentStep >= spinningIndices.length) {
                         finalize(); 
                         return; 
                     }
@@ -887,7 +856,7 @@ function finalize() {
     const spinBtn = DOM.get('btnSpin');
     if (spinBtn) spinBtn.disabled = false; 
     
-    if (dbdBucket.currentMode !== 'killer_addon' && dbdBucket.currentSpunPerks && dbdBucket.currentSpunPerks.length === getPerkSlotCount()) {
+    if (dbdBucket.currentMode !== 'killer_addon') {
         let validPerks = dbdBucket.currentSpunPerks.filter(p => p !== null);
         const scoreDisplay = DOM.get('averageScoreDisplay');
         if (scoreDisplay) {
@@ -1096,7 +1065,6 @@ if (typeof window !== 'undefined') window.addEventListener('DOMContentLoaded', (
         if (dbdBucket.isSpinning) return;
         const previousSlotCount = getPerkSlotCount();
         dbdBucket.newPerksOnly = !dbdBucket.newPerksOnly;
-        updatePerkSlotVisibility();
         if (getPerkSlotCount() !== previousSlotCount) resetSlots(true);
         btnNewPerksOnly.classList.toggle('active', dbdBucket.newPerksOnly);
         btnNewPerksOnly.setAttribute('aria-pressed', String(dbdBucket.newPerksOnly));
