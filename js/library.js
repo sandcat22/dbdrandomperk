@@ -954,7 +954,7 @@ const killerAddons = {
         { name: "영양 가득한 슬러리", file: "nutritionalSlurry.webp", rarity: "common" },
         { name: "진단 도구(수리용)", file: "diagnosticToolRepair.webp", rarity: "common" },
         { name: "중수", file: "heavyWater.webp", rarity: "common" },
-        { name: "부서진 보안 열쇠", file: "brokenSecurityKey.webp", rarity: "common" },
+        { name: "부숴진 보안 열쇠", file: "brokenSecurityKey.webp", rarity: "common" },
         { name: "화장된 유골", file: "crematedRemains.webp", rarity: "uncommon" },
         { name: "크리오젤", file: "cryoGel.webp", rarity: "uncommon" },
         { name: "초음파 센서", file: "ultrasonicSensor.webp", rarity: "uncommon" },
