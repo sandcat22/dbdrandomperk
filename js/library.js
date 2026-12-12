@@ -54,7 +54,7 @@ const survivors = [
 
 /* STREAMING_CHUNK:Defining killer perks... */
 const killerPerkData = [
-    { name: "주술: 죽음의 대한 공포", file: "hexScaredToDeath.webp", category: "슬래셔" },
+    { name: "주술: 죽음에 대한 공포", file: "hexScaredToDeath.webp", category: "슬래셔" },
     { name: "고요한 그림자", file: "silentShadow.webp", category: "슬래셔" },
     { name: "난동", file: "rampage.webp", category: "슬래셔" },
     { name: "시간 여행", file: "turnBackTheClock.webp", category: "역병" },
@@ -210,7 +210,7 @@ const killerTiers = {
     5: ["깜짝 상자", "부정한 개입", "교착 상태", "재앙: 고통의 울림", "차단 스위치", "주술: 파멸", "시간 여행", "폭발", "주술: 사냥의 전율", "숨을 곳 없음", "파멸의 소고기"],
     4: ["암울한 수용", "눈속임", "밝은 귀", "출구 없음", "서지", "치명적인 추적자", "주술: 불멸", "주술: 피할 수 없는 죽음", "주술: 피의 호의", "주술: 하이브 마인드", "동요", "땜장이", "비밀 프로젝트", "간호사의 소명", "악독한 도살자", "주술: 펜티멘토", "불협화음", "감시와 학대", "가장 좋은 것은 마지막에", "마인드 브레이커", "권세", "최후의 일격", "프랭클린의 죽음", "바비큐 & 칠리"],
     3: ["주술: 삼켜지는 희망", "통제불능", "영원한 친구", "은밀한 추격", "소멸", "소금물의 부름", "재앙: 분노의 홍수", "드래곤의 손아귀", "인내심", "재앙: 고통의 선물", "전율의 기쁨", "재앙: 들쭉날쭉한 나침반", "주술: 군중 통제", "포식자", "빠른 잔혹함", "나를 기억하나", "무자비한 태풍", "전염성 공포", "선택하라", "감시", "원한", "천벌", "피의 교도관", "짐승 같은 힘", "속삭임", "광대 공포증", "주술: 원혼이 깃든 대지", "주술: 제3의 봉인", "아이언 메이든", "어둠의 헌신", "드러난 어둠", "주술: 어둠을 마주하라", "자만심", "강타!", "머신 러닝", "먹이 농락", "어둠 속의 첩자", "천상 존재의 목격", "주술: 손아귀에 있느니", "초토화", "웃음거리", "살육의 향연", "장난질"], // ✨ 심판·테리파이어 퍽 추가 (기본 3티어)
-    2: ["주술: 죽음의 대한 공포", "사슴 사냥꾼", "비참함", "기만", "강철의 손아귀", "가차 없는 공격", "재앙: 거대한 신전", "모든 수단을 동원", "주술: 운명의 노리개", "재앙: 진물의 상처", "불안한 존재", "집요한 사냥개", "그림자의 피조물", "빛의 피조물", "천식", "사망 공포증", "압도적인 존재감", "과충전", "맹수", "텃세", "주술: 사냥꾼의 자장가", "분노의 영혼", "미친 투지", "잔심 전술", "피의 메아리", "기어 헤드", "주술: 응징", "호더", "억압", "덕통사고", "패혈성 손길", "레버리지", "시작된 게임", "유전학적 한계", "강압 받은 망설임", "해방", "불의", "대실패", "흔들리는 천둥", "인정사정없이", "방황하는 눈빛", "꺼져 가는 빛", "때려눕히기", "격분", "재앙: 집행인의 손재주", "잔혹한 속박", "강압 받은 속죄", "고통의 흔적", "죽음 결속", "주술: 노리개", "우월한 신체", "깨어난 자각", "종착역", "궁극의 무기", "에이리언의 직감", "주술: 같이 놀자", "건전지 포함", "조율 엮기", "어둠의 오만함", "인간의 탐욕", "주술: 비참함 그 자체", "영결의 뒤얽힘"],
+    2: ["주술: 죽음에 대한 공포", "사슴 사냥꾼", "비참함", "기만", "강철의 손아귀", "가차 없는 공격", "재앙: 거대한 신전", "모든 수단을 동원", "주술: 운명의 노리개", "재앙: 진물의 상처", "불안한 존재", "집요한 사냥개", "그림자의 피조물", "빛의 피조물", "천식", "사망 공포증", "압도적인 존재감", "과충전", "맹수", "텃세", "주술: 사냥꾼의 자장가", "분노의 영혼", "미친 투지", "잔심 전술", "피의 메아리", "기어 헤드", "주술: 응징", "호더", "억압", "덕통사고", "패혈성 손길", "레버리지", "시작된 게임", "유전학적 한계", "강압 받은 망설임", "해방", "불의", "대실패", "흔들리는 천둥", "인정사정없이", "방황하는 눈빛", "꺼져 가는 빛", "때려눕히기", "격분", "재앙: 집행인의 손재주", "잔혹한 속박", "강압 받은 속죄", "고통의 흔적", "죽음 결속", "주술: 노리개", "우월한 신체", "깨어난 자각", "종착역", "궁극의 무기", "에이리언의 직감", "주술: 같이 놀자", "건전지 포함", "조율 엮기", "어둠의 오만함", "인간의 탐욕", "주술: 비참함 그 자체", "영결의 뒤얽힘"],
     1: ["고요한 그림자", "난동", "격렬한 중얼거림", "굶주림", "주술: 파멸의 서곡", "힘없는 손길", "주술: 비참한 운명", "아무도 자유롭지 않다", "구인", "유령 공포", "조각난 희망"]
 };
 
@@ -269,8 +269,8 @@ const killerAddons = {
         { name: "체스말", file: "chessPiece.webp", rarity: "ultra_rare" }
     ],
     trapper: [
-        { name: "덧 설치용 장갑", file: "trapperGloves.webp", rarity: "common" },
-        { name: "보강된 덧", file: "paddedJaws.webp", rarity: "common" },
+        { name: "덫 설치용 장갑", file: "trapperGloves.webp", rarity: "common" },
+        { name: "보강된 덫", file: "paddedJaws.webp", rarity: "common" },
         { name: "임시방편 붕대", file: "makeshiftWrap.webp", rarity: "common" },
         { name: "곰 기름", file: "bearOil.webp", rarity: "common" },
         { name: "왁스 블럭", file: "waxBrick.webp", rarity: "uncommon" },
@@ -278,12 +278,12 @@ const killerAddons = {
         { name: "길어진 턱", file: "lengthenedJaws.webp", rarity: "uncommon" },
         { name: "커피 찌꺼기", file: "coffeeGrounds.webp", rarity: "uncommon" },
         { name: "4코일 스프링 키트", file: "4-CoilSpringKit.webp", rarity: "uncommon" },
-        { name: "덧 운반용 가방", file: "trapperBag.webp", rarity: "rare" },
+        { name: "덫 운반용 가방", file: "trapperBag.webp", rarity: "rare" },
         { name: "타르 병", file: "tarBottle.webp", rarity: "rare" },
         { name: "보조 코일", file: "secondaryCoil.webp", rarity: "rare" },
         { name: "녹슨 턱", file: "rustedJaws.webp", rarity: "rare" },
         { name: "고정용 공구", file: "fasteningTools.webp", rarity: "rare" },
-        { name: "덧 운반용 자루", file: "trapperSack.webp", rarity: "very_rare" },
+        { name: "덫 운반용 자루", file: "trapperSack.webp", rarity: "very_rare" },
         { name: "고탄력 스프링", file: "tensionSpring.webp", rarity: "very_rare" },
         { name: "매끄러운 코일", file: "oilyCoil.webp", rarity: "very_rare" },
         { name: "연마석", file: "honingStone.webp", rarity: "very_rare" },
@@ -473,7 +473,7 @@ const killerAddons = {
         { name: "양 그림 블럭", file: "sheepBlock.webp", rarity: "common" },
         { name: "평범한 갈퀴", file: "prototypeClaws.webp", rarity: "uncommon" },
         { name: "야외용 노끈", file: "outdoorRope.webp", rarity: "uncommon" },
-        { name: "넨시의 스케치", file: "nancysSketch.webp", rarity: "uncommon" },
+        { name: "낸시의 스케치", file: "nancysSketch.webp", rarity: "uncommon" },
         { name: "초록색 드레스", file: "greenDress.webp", rarity: "uncommon" },
         { name: "고양이 그림 블럭", file: "catBlock.webp", rarity: "uncommon" },
         { name: "유니콘 그림 블럭", file: "unicornBlock.webp", rarity: "rare" },
@@ -954,7 +954,7 @@ const killerAddons = {
         { name: "영양 가득한 슬러리", file: "nutritionalSlurry.webp", rarity: "common" },
         { name: "진단 도구(수리용)", file: "diagnosticToolRepair.webp", rarity: "common" },
         { name: "중수", file: "heavyWater.webp", rarity: "common" },
-        { name: "부숴진 보안 열쇠", file: "brokenSecurityKey.webp", rarity: "common" },
+        { name: "부서진 보안 열쇠", file: "brokenSecurityKey.webp", rarity: "common" },
         { name: "화장된 유골", file: "crematedRemains.webp", rarity: "uncommon" },
         { name: "크리오젤", file: "cryoGel.webp", rarity: "uncommon" },
         { name: "초음파 센서", file: "ultrasonicSensor.webp", rarity: "uncommon" },
