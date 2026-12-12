@@ -54,10 +54,10 @@ const survivors = [
 
 /* STREAMING_CHUNK:Defining killer perks... */
 const killerPerkData = [
-    { name: "주술: 죽음의 대한 공포", file: "hexScaredToDeath.webp", category: "슬래셔" },
+    { name: "주술: 죽음에 대한 공포", file: "hexScaredToDeath.webp", category: "슬래셔" },
     { name: "고요한 그림자", file: "silentShadow.webp", category: "슬래셔" },
     { name: "난동", file: "rampage.webp", category: "슬래셔" },
-    { name: "시간 여행", file: "turnBackTheClock.webp", category: "역병" },
+    { name: "시간 역행", file: "turnBackTheClock.webp", category: "역병" },
     { name: "비밀 프로젝트", file: "secretProject.webp", category: "닥터" },
     { name: "주술: 하이브 마인드", file: "hexHiveMind.webp", category: "해그" },
     { name: "격렬한 중얼거림", file: "bitterMurmur.webp", category: "공용 퍽" }, { name: "사슴 사냥꾼", file: "deerstalker.webp", category: "공용 퍽" },
@@ -65,10 +65,10 @@ const killerPerkData = [
     { name: "주술: 사냥의 전율", file: "hexThrillOfTheHunt.webp", category: "공용 퍽" }, { name: "기만", file: "insidious.webp", category: "공용 퍽" },
     { name: "강철의 손아귀", file: "ironGrasp.webp", category: "공용 퍽" }, { name: "조각난 희망", file: "shatteredHope.webp", category: "공용 퍽" },
     { name: "악독한 도살자", file: "sloppyButcher.webp", category: "공용 퍽" }, { name: "어둠 속의 첩자", file: "spiesFromTheShadows.webp", category: "공용 퍽" },
-    { name: "가차 없는 공격", file: "unrelenting.webp", category: "공용 퍽" }, { name: "속삭임", file: "whispers.webp", category: "공용 퍽" },
-    { name: "재앙: 거대한 신전", file: "scourgeHookMonstrousShrine.webp", category: "공용 퍽" }, { name: "모든 수단을 동원", file: "noHoldsBarred.webp", category: "공용 퍽" },
-    { name: "주술: 운명의 노리개", file: "hexFortunesFool.webp", category: "공용 퍽" }, { name: "재앙: 진물의 상처", file: "scourgeHookWeepingWounds.webp", category: "공용 퍽" },
-    { name: "불안한 존재", file: "unnervingPresence.webp", category: "트래퍼" }, { name: "짐승 같은 힘", file: "brutalStrength.webp", category: "트래퍼" },
+    { name: "가차없는 공격", file: "unrelenting.webp", category: "공용 퍽" }, { name: "속삭임", file: "whispers.webp", category: "공용 퍽" },
+    { name: "재앙의 갈고리: 거대한 신전", file: "scourgeHookMonstrousShrine.webp", category: "공용 퍽" }, { name: "모든 수단을 동원", file: "noHoldsBarred.webp", category: "공용 퍽" },
+    { name: "주술: 운명의 노리개", file: "hexFortunesFool.webp", category: "공용 퍽" }, { name: "재앙의 갈고리: 진물의 상처", file: "scourgeHookWeepingWounds.webp", category: "공용 퍽" },
+    { name: "불안한 존재", file: "unnervingPresence.webp", category: "트래퍼" }, { name: "짐승같은 힘", file: "brutalStrength.webp", category: "트래퍼" },
     { name: "동요", file: "agitation.webp", category: "트래퍼" }, { name: "포식자", file: "predator.webp", category: "레이스" },
     { name: "집요한 사냥개", file: "bloodhound.webp", category: "레이스" }, { name: "그림자의 피조물", file: "shadowborn.webp", category: "레이스" },
     { name: "인내심", file: "enduring.webp", category: "힐빌리" }, { name: "빛의 피조물", file: "lightborn.webp", category: "힐빌리" },
@@ -92,23 +92,23 @@ const killerPerkData = [
     { name: "호더", file: "hoarder.webp", category: "쌍둥이" }, { name: "억압", file: "oppression.webp", category: "쌍둥이" },
     { name: "최후의 일격", file: "coupDeGrace.webp", category: "쌍둥이" }, { name: "덕통사고", file: "starstruck.webp", category: "트릭스터" },
     { name: "주술: 군중 통제", file: "hexCrowdControl.webp", category: "트릭스터" }, { name: "출구 없음", file: "noWayOut.webp", category: "트릭스터" },
-    { name: "암울한 수용", file: "grimEmbrace.webp", category: "예술가" }, { name: "재앙: 고통의 울림", file: "scourgeHookPainResonance.webp", category: "예술가" },
+    { name: "암울한 수용", file: "grimEmbrace.webp", category: "예술가" }, { name: "재앙의 갈고리: 고통의 울림", file: "scourgeHookPainResonance.webp", category: "예술가" },
     { name: "주술: 펜티멘토", file: "hexPentimento.webp", category: "예술가" }, { name: "소멸", file: "dissolution.webp", category: "드레지" },
     { name: "드러난 어둠", file: "darknessRevealed.webp", category: "드레지" }, { name: "패혈성 손길", file: "septicTouch.webp", category: "드레지" },
     { name: "숨을 곳 없음", file: "nowhereToHide.webp", category: "기사" }, { name: "주술: 어둠을 마주하라", file: "hexFaceTheDarkness.webp", category: "기사" },
     { name: "자만심", file: "hubris.webp", category: "기사" }, { name: "강타!", file: "thwack.webp", category: "해골 상인" },
     { name: "레버리지", file: "leverage.webp", category: "해골 상인" }, { name: "시작된 게임", file: "gameAfoot.webp", category: "해골 상인" },
-    { name: "유전학적 한계", file: "geneticLimits.webp", category: "특이점" }, { name: "강압 받은 망설임", file: "forcedHesitation.webp", category: "특이점" },
+    { name: "유전자적 한계", file: "geneticLimits.webp", category: "특이점" }, { name: "강압 받은 망설임", file: "forcedHesitation.webp", category: "특이점" },
     { name: "머신 러닝", file: "machineLearning.webp", category: "특이점" }, { name: "해방", file: "unbound.webp", category: "미지의 존재" },
     { name: "불의", file: "unforeseen.webp", category: "미지의 존재" }, { name: "대실패", file: "undone.webp", category: "미지의 존재" },
-    { name: "흔들리는 천둥", file: "allShakingThunder.webp", category: "조련사" }, { name: "재앙: 들쭉날쭉한 나침반", file: "scourgeHookJaggedCompass.webp", category: "조련사" },
+    { name: "흔들리는 천둥", file: "allShakingThunder.webp", category: "조련사" }, { name: "재앙의 갈고리: 들쭉날쭉한 나침반", file: "scourgeHookJaggedCompass.webp", category: "조련사" },
     { name: "인정사정없이", file: "noQuarter.webp", category: "조련사" }, { name: "굶주림", file: "ravenous.webp", category: "끄라스" },
     { name: "방황하는 눈빛", file: "wanderingEye.webp", category: "끄라스" }, { name: "주술: 파멸의 서곡", file: "hexOvertureOfDoom.webp", category: "끄라스" },
     { name: "가장 좋은 것은 마지막에", file: "saveTheBestForLast.webp", category: "쉐이프" }, { name: "먹이 농락", file: "playWithYourFood.webp", category: "쉐이프" },
     { name: "꺼져 가는 빛", file: "dyingLight.webp", category: "쉐이프" }, { name: "때려눕히기", file: "knockOut.webp", category: "카니발" },
     { name: "바비큐 & 칠리", file: "barbecueAndChilli.webp", category: "카니발" }, { name: "프랭클린의 죽음", file: "franklinsDemise.webp", category: "카니발" },
     { name: "격분", file: "fireUp.webp", category: "나이트메어" }, { name: "나를 기억하나", file: "rememberMe.webp", category: "나이트메어" },
-    { name: "피의 교도관", file: "bloodWarden.webp", category: "나이트메어" }, { name: "재앙: 집행인의 손재주", file: "scourgeHookHangmansTrick.webp", category: "피그" },
+    { name: "피의 교도관", file: "bloodWarden.webp", category: "나이트메어" }, { name: "재앙의 갈고리: 집행인의 손재주", file: "scourgeHookHangmansTrick.webp", category: "피그" },
     { name: "감시", file: "surveillance.webp", category: "피그" }, { name: "선택하라", file: "makeYourChoice.webp", category: "피그" },
     { name: "밝은 귀", file: "imAllEars.webp", category: "고스트페이스" }, { name: "전율의 기쁨", file: "thrillingTremors.webp", category: "고스트페이스" },
     { name: "은밀한 추격", file: "furtiveChase.webp", category: "고스트페이스" }, { name: "서지", file: "surge.webp", category: "데모고르곤" },
@@ -117,7 +117,7 @@ const killerPerkData = [
     { name: "죽음 결속", file: "deathbound.webp", category: "처형자" }, { name: "치명적인 추적자", file: "lethalPursuer.webp", category: "네메시스" },
     { name: "히스테리", file: "hysteria.webp", category: "네메시스" }, { name: "폭발", file: "eruption.webp", category: "네메시스" },
     { name: "교착 상태", file: "deadlock.webp", category: "수도사" }, { name: "주술: 노리개", file: "hexPlaything.webp", category: "수도사" },
-    { name: "재앙: 고통의 선물", file: "scourgeHookGiftOfPain.webp", category: "수도사" }, { name: "재앙: 분노의 홍수", file: "scourgeHookFloodsOfRage.webp", category: "원령" },
+    { name: "재앙의 갈고리: 고통의 선물", file: "scourgeHookGiftOfPain.webp", category: "수도사" }, { name: "재앙의 갈고리: 분노의 홍수", file: "scourgeHookFloodsOfRage.webp", category: "원령" },
     { name: "소금물의 부름", file: "callOfBrine.webp", category: "원령" }, { name: "무자비한 태풍", file: "mercilessStorm.webp", category: "원령" },
     { name: "우월한 신체", file: "superiorAnatomy.webp", category: "마스터마인드" }, { name: "깨어난 자각", file: "awakenedAwareness.webp", category: "마스터마인드" },
     { name: "종착역", file: "terminus.webp", category: "마스터마인드" }, { name: "궁극의 무기", file: "ultimateWeapon.webp", category: "제노모프" },
@@ -143,9 +143,9 @@ const killerPerkData = [
 
 /* STREAMING_CHUNK:Defining survivor perks... */
 const survivorPerkData = [
-    { name: "반대심문", file: "crossExamination.webp", category: "셰인 위그와스" },
+    { name: "반대 신문", file: "crossExamination.webp", category: "셰인 위그와스" },
     { name: "풀악셀", file: "wideOpenThrottle.webp", category: "셰인 위그와스" },
-    { name: "도움의 손길", file: "lendaHand.webp", category: "셰인 위그와스" },
+    { name: "도움의 손", file: "lendaHand.webp", category: "셰인 위그와스" },
     { name: "몰입 상태", file: "flowState.webp", category: "권태영" }, { name: "우리만의 공간", file: "aPlaceForUs.webp", category: "권태영" }, { name: "5수 앞", file: "fiveMovesAhead.webp", category: "권태영" },
     { name: "기도: 거미줄치기", file: "invocationWeavingSpiders.webp", category: "세이블 와드" }, { name: "그림자의 힘", file: "strengthInShadows.webp", category: "세이블 와드" }, { name: "사악함", file: "wicked.webp", category: "세이블 와드" },
     { name: "음유시인의 영감", file: "bardicInspiration.webp", category: "아스트리 야자르" }, { name: "반사된 환영", file: "mirroredIllusion.webp", category: "아스트리 야자르" }, { name: "고요한 시선", file: "stillSight.webp", category: "아스트리 야자르" },
@@ -167,7 +167,7 @@ const survivorPerkData = [
     { name: "행운", file: "luckyBreak.webp", category: "유이 키무라" }, { name: "필요하다면 무엇이든", file: "anyMeansNecessary.webp", category: "유이 키무라" }, { name: "탈출", file: "breakout.webp", category: "유이 키무라" },
     { name: "비공개 조건", file: "offTheRecord.webp", category: "자리나 카시르" }, { name: "오보", file: "redHerring.webp", category: "자리나 카시르" }, { name: "국민을 위하여", file: "forThePeople.webp", category: "자리나 카시르" },
     { name: "선견지명", file: "visionary.webp", category: "펠릭스 릭터" }, { name: "필사의 조치", file: "desperateMeasures.webp", category: "펠릭스 릭터" }, { name: "견고함", file: "builtToLast.webp", category: "펠릭스 릭터" },
-    { name: "판단", file: "appraisal.webp", category: "엘로디 라코토" }, { name: "속임수", file: "deception.webp", category: "엘로디 라코토" }, { name: "힘찬 발버둥", file: "powerStruggle.webp", category: "엘로디 라코토" },
+    { name: "판별", file: "appraisal.webp", category: "엘로디 라코토" }, { name: "속임수", file: "deception.webp", category: "엘로디 라코토" }, { name: "힘찬 발버둥", file: "powerStruggle.webp", category: "엘로디 라코토" },
     { name: "고속 승진", file: "fastTrack.webp", category: "이윤진" }, { name: "대 히트", file: "smashHit.webp", category: "이윤진" }, { name: "자기 보호", file: "selfPreservation.webp", category: "이윤진" },
     { name: "예지력", file: "clairvoyance.webp", category: "미카엘라 레이드" }, { name: "호재: 치료의 순환", file: "boonCircleOfHealing.webp", category: "미카엘라 레이드" }, { name: "호재: 그림자 미행", file: "boonShadowStep.webp", category: "미카엘라 레이드" },
     { name: "극복", file: "overcome.webp", category: "요나 바스케스" }, { name: "교정 조치", file: "correctiveAction.webp", category: "요나 바스케스" }, { name: "호재: 지수", file: "boonExponential.webp", category: "요나 바스케스" },
@@ -184,17 +184,17 @@ const survivorPerkData = [
     { name: "정신 차려!", file: "wakeUp.webp", category: "쿠엔틴 스미스" }, { name: "약제학", file: "pharmacy.webp", category: "쿠엔틴 스미스" }, { name: "불침번", file: "vigil.webp" , category: "쿠엔틴 스미스"},
     { name: "집념", file: "tenacity.webp", category: "탭 형사" }, { name: "형사의 직감", file: "detectivesHunch.webp", category: "탭 형사" }, { name: "잠복 근무", file: "stakeOut.webp", category: "탭 형사" },
     { name: "뒤집기", file: "flipFlop.webp", category: "애슐리 제이 윌리엄스" }, { name: "재정비", file: "buckleUp.webp", category: "애슐리 제이 윌리엄스" }, { name: "남자의 패기", file: "mettleOfMan.webp", category: "애슐리 제이 윌리엄스" },
-    { name: "베이시터", file: "babysitter.webp", category: "스티브 해링턴" }, { name: "동료애", file: "camaraderie.webp", category: "스티브 해링턴" }, { name: "새로운 활력", file: "secondWind.webp", category: "스티브 해링턴" },
+    { name: "베이비시터", file: "babysitter.webp", category: "스티브 해링턴" }, { name: "동료애", file: "camaraderie.webp", category: "스티브 해링턴" }, { name: "새로운 활력", file: "secondWind.webp", category: "스티브 해링턴" },
     { name: "함께라면 더 좋지", file: "betterTogether.webp", category: "낸시 휠러" }, { name: "시선 고정", file: "fixated.webp", category: "낸시 휠러" }, { name: "내면의 힘", file: "innerStrength.webp", category: "낸시 휠러" },
     { name: "소울 가드", file: "soulGuard.webp", category: "쉐릴 메이슨" }, { name: "피의 협정", file: "bloodPact.webp", category: "쉐릴 메이슨" }, { name: "억압된 동맹", file: "repressedAlliance.webp", category: "쉐릴 메이슨" },
     { name: "고통 참기", file: "biteTheBullet.webp", category: "레온 S. 케네디" }, { name: "섬광탄", file: "flashbang.webp", category: "레온 S. 케네디" }, { name: "신입의 패기", file: "rookieSpirit.webp", category: "레온 S. 케네디" },
     { name: "저항력", file: "counterforce.webp", category: "질 발렌타인" }, { name: "부활", file: "resurgence.webp", category: "질 발렌타인" }, { name: "폭풍형 지뢰", file: "blastMine.webp", category: "질 발렌타인" },
     { name: "보호자 지도", file: "parentalGuidance.webp", category: "요이치 아사카와" }, { name: "공감대 형성", file: "empathicConnection.webp", category: "요이치 아사카와" }, { name: "호재: 암흑 이론", file: "boonDarkTheory.webp", category: "요이치 아사카와" },
     { name: "도청 장치", file: "wiretap.webp", category: "에이다 웡" }, { name: "반응성 치료", file: "reactiveHealing.webp", category: "에이다 웡" }, { name: "낮은 관심", file: "lowProfile.webp" , category: "에이다 웡"},
-    { name: "새것 보다 낫다", file: "betterThanNew.webp", category: "레베카 체임버스" }, { name: "안도감", file: "reassurance.webp", category: "레베카 체임버스" }, { name: "과집중", file: "hyperfocus.webp", category: "레베카 체임버스" },
+    { name: "새 것보다 낫다", file: "betterThanNew.webp", category: "레베카 체임버스" }, { name: "안도감", file: "reassurance.webp", category: "레베카 체임버스" }, { name: "과집중", file: "hyperfocus.webp", category: "레베카 체임버스" },
     { name: "극작법", file: "dramaturgy.webp", category: "니콜라스 케이지" }, { name: "연기 파트너", file: "scenePartner.webp", category: "니콜라스 케이지" }, { name: "플롯 트위스트", file: "plotTwist.webp", category: "니콜라스 케이지" },
     { name: "럭키 스타", file: "luckyStar.webp", category: "엘런 리플리" }, { name: "화학물질 함정", file: "chemicalTrap.webp", category: "엘런 리플리" }, { name: "날렵함", file: "lightFooted.webp", category: "엘런 리플리" },
-    { name: "호재: 조명", file: "boonIllumination.webp", category: "앨런 웨이크" }, { name: "빛의 챔피언", file: "championOfLight.webp", category: "앨런 웨이크" }, { name: "마감일", file: "deadline.webp", category: "앨런 웨이크" },
+    { name: "호재: 깨달음", file: "boonIllumination.webp", category: "앨런 웨이크" }, { name: "빛의 챔피언", file: "championOfLight.webp", category: "앨런 웨이크" }, { name: "마감일", file: "deadline.webp", category: "앨런 웨이크" },
     // ✨ 신규 생존자(오로라 스타도터) 퍽 추가
     { name: "노력의 결실", file: "fruitsOfYourLabor.webp", category: "오로라 스타도터" },
     { name: "구원의 울음소리", file: "salvationsCry.webp", category: "오로라 스타도터" },
@@ -207,18 +207,18 @@ const survivorPerkData = [
 
 /* STREAMING_CHUNK:Defining tiers... */
 const killerTiers = {
-    5: ["깜짝 상자", "부정한 개입", "교착 상태", "재앙: 고통의 울림", "차단 스위치", "주술: 파멸", "시간 여행", "폭발", "주술: 사냥의 전율", "숨을 곳 없음", "파멸의 소고기"],
+    5: ["깜짝 상자", "부정한 개입", "교착 상태", "재앙의 갈고리: 고통의 울림", "차단 스위치", "주술: 파멸", "시간 역행", "폭발", "주술: 사냥의 전율", "숨을 곳 없음", "파멸의 소고기"],
     4: ["암울한 수용", "눈속임", "밝은 귀", "출구 없음", "서지", "치명적인 추적자", "주술: 불멸", "주술: 피할 수 없는 죽음", "주술: 피의 호의", "주술: 하이브 마인드", "동요", "땜장이", "비밀 프로젝트", "간호사의 소명", "악독한 도살자", "주술: 펜티멘토", "불협화음", "감시와 학대", "가장 좋은 것은 마지막에", "마인드 브레이커", "권세", "최후의 일격", "프랭클린의 죽음", "바비큐 & 칠리"],
-    3: ["주술: 삼켜지는 희망", "통제불능", "영원한 친구", "은밀한 추격", "소멸", "소금물의 부름", "재앙: 분노의 홍수", "드래곤의 손아귀", "인내심", "재앙: 고통의 선물", "전율의 기쁨", "재앙: 들쭉날쭉한 나침반", "주술: 군중 통제", "포식자", "빠른 잔혹함", "나를 기억하나", "무자비한 태풍", "전염성 공포", "선택하라", "감시", "원한", "천벌", "피의 교도관", "짐승 같은 힘", "속삭임", "광대 공포증", "주술: 원혼이 깃든 대지", "주술: 제3의 봉인", "아이언 메이든", "어둠의 헌신", "드러난 어둠", "주술: 어둠을 마주하라", "자만심", "강타!", "머신 러닝", "먹이 농락", "어둠 속의 첩자", "천상 존재의 목격", "주술: 손아귀에 있느니", "초토화", "웃음거리", "살육의 향연", "장난질"], // ✨ 심판·테리파이어 퍽 추가 (기본 3티어)
-    2: ["주술: 죽음의 대한 공포", "사슴 사냥꾼", "비참함", "기만", "강철의 손아귀", "가차 없는 공격", "재앙: 거대한 신전", "모든 수단을 동원", "주술: 운명의 노리개", "재앙: 진물의 상처", "불안한 존재", "집요한 사냥개", "그림자의 피조물", "빛의 피조물", "천식", "사망 공포증", "압도적인 존재감", "과충전", "맹수", "텃세", "주술: 사냥꾼의 자장가", "분노의 영혼", "미친 투지", "잔심 전술", "피의 메아리", "기어 헤드", "주술: 응징", "호더", "억압", "덕통사고", "패혈성 손길", "레버리지", "시작된 게임", "유전학적 한계", "강압 받은 망설임", "해방", "불의", "대실패", "흔들리는 천둥", "인정사정없이", "방황하는 눈빛", "꺼져 가는 빛", "때려눕히기", "격분", "재앙: 집행인의 손재주", "잔혹한 속박", "강압 받은 속죄", "고통의 흔적", "죽음 결속", "주술: 노리개", "우월한 신체", "깨어난 자각", "종착역", "궁극의 무기", "에이리언의 직감", "주술: 같이 놀자", "건전지 포함", "조율 엮기", "어둠의 오만함", "인간의 탐욕", "주술: 비참함 그 자체", "영결의 뒤얽힘"],
+    3: ["주술: 삼켜지는 희망", "통제불능", "영원한 친구", "은밀한 추격", "소멸", "소금물의 부름", "재앙의 갈고리: 분노의 홍수", "드래곤의 손아귀", "인내심", "재앙의 갈고리: 고통의 선물", "전율의 기쁨", "재앙의 갈고리: 들쭉날쭉한 나침반", "주술: 군중 통제", "포식자", "빠른 잔혹함", "나를 기억하나", "무자비한 태풍", "전염성 공포", "선택하라", "감시", "원한", "천벌", "피의 교도관", "짐승같은 힘", "속삭임", "광대 공포증", "주술: 원혼이 깃든 대지", "주술: 제3의 봉인", "아이언 메이든", "어둠의 헌신", "드러난 어둠", "주술: 어둠을 마주하라", "자만심", "강타!", "머신 러닝", "먹이 농락", "어둠 속의 첩자", "천상 존재의 목격", "주술: 손아귀에 있느니", "초토화", "웃음거리", "살육의 향연", "장난질"], // ✨ 심판·테리파이어 퍽 추가 (기본 3티어)
+    2: ["주술: 죽음에 대한 공포", "사슴 사냥꾼", "비참함", "기만", "강철의 손아귀", "가차없는 공격", "재앙의 갈고리: 거대한 신전", "모든 수단을 동원", "주술: 운명의 노리개", "재앙의 갈고리: 진물의 상처", "불안한 존재", "집요한 사냥개", "그림자의 피조물", "빛의 피조물", "천식", "사망 공포증", "압도적인 존재감", "과충전", "맹수", "텃세", "주술: 사냥꾼의 자장가", "분노의 영혼", "미친 투지", "잔심 전술", "피의 메아리", "기어 헤드", "주술: 응징", "호더", "억압", "덕통사고", "패혈성 손길", "레버리지", "시작된 게임", "유전자적 한계", "강압 받은 망설임", "해방", "불의", "대실패", "흔들리는 천둥", "인정사정없이", "방황하는 눈빛", "꺼져 가는 빛", "때려눕히기", "격분", "재앙의 갈고리: 집행인의 손재주", "잔혹한 속박", "강압 받은 속죄", "고통의 흔적", "죽음 결속", "주술: 노리개", "우월한 신체", "깨어난 자각", "종착역", "궁극의 무기", "에이리언의 직감", "주술: 같이 놀자", "건전지 포함", "조율 엮기", "어둠의 오만함", "인간의 탐욕", "주술: 비참함 그 자체", "영결의 뒤얽힘"],
     1: ["고요한 그림자", "난동", "격렬한 중얼거림", "굶주림", "주술: 파멸의 서곡", "힘없는 손길", "주술: 비참한 운명", "아무도 자유롭지 않다", "구인", "유령 공포", "조각난 희망"]
 };
 
 const survivorTiers = {
     5: ["전력 질주", "아드레날린", "회복력", "기회의 창", "죽기살기", "결정적인 일격", "비공개 조건", "데자뷰", "과집중", "안도감", "유연함", "5수 앞"],
-    4: ["날렵함", "불침번", "동질감", "우린 해낼거야", "극작법", "부활", "부담 감당", "베이시터", "내면의 힘", "빛의 챔피언", "탈출", "불굴", "균형잡힌 착지", "백그라운드 플레이어", "구조", "국민을 위하여", "뒤틀림", "유대감"],
+    4: ["날렵함", "불침번", "동질감", "우린 해낼거야", "극작법", "부활", "부담 감당", "베이비시터", "내면의 힘", "빛의 챔피언", "탈출", "불굴", "균형잡힌 착지", "백그라운드 플레이어", "구조", "국민을 위하여", "뒤틀림", "유대감"],
     3: ["차분한 영혼", "정면충돌", "공감", "우리는 영원히 살거야", "남자의 패기", "기민함", "자기 증명", "식물학 지식", "섬광탄", "화학물질 함정", "등골이 오싹해", "희망", "빠르고 조용하게", "블러드 러시", "리더", "호재: 치료의 순환", "어두운 감각", "교란", "속임수", "플롯 트위스트", "반사된 환영", "음유시인의 영감", "하나-둘-셋-넷!", "노력의 결실", "구원의 울음소리", "호재: 확고부동", "발키리의 분노", "공유된 트라우마", "역대 최고의 선물"], // ✨ 오로라·시에나 퍽 추가 (기본 3티어)
-    2: ["극복", "빌려온 시간", "아무도 버려두지 않아", "대 히트", "고요한 시선", "경량화", "약탈자의 본능", "작은 사냥감", "굳건한 의지", "노련함", "통찰력", "판돈 올리기", "기술자", "신경 쓰지 마", "나와 함께 춤을", "들끓는 화", "독학자", "부수기", "갱생 지도", "연대", "침착", "행운", "필요하다면 무엇이든", "오보", "선견지명", "필사의 조치", "견고함", "판단", "힘찬 발버둥", "고속 승진", "자기 보호", "예지력", "호재: 그림자 미행", "교정 조치", "호재: 지수", "이너 포커스", "남은 출현", "지나친 열성", "잠재 에너지", "안개에 관해서", "빠른 포석", "친선 경기", "팀워크: 두 사람의 힘", "제멋대로", "팀워크: 단체 잠행", "분쟁 조정자", "탄생의 목적", "청소부", "돌연 중단", "무해함", "주의의무", "신속 대응", "도로 위에 삶", "고스트 노트", "집착의 대상", "홀로 남겨진 자", "정신 차려!", "약제학", "집념", "형사의 직감", "잠복 근무", "뒤집기", "재정비", "동료애", "새로운 활력", "함께라면 더 좋지", "시선 고정", "소울 가드", "피의 협정", "억압된 동맹", "고통 참기", "폭풍형 지뢰", "보호자 지도", "공감대 형성", "호재: 암흑 이론", "도청 장치", "반응성 치료", "낮은 관심", "새것 보다 낫다", "연기 파트너", "럭키 스타", "호재: 조명", "마감일", "자가 치료"],
+    2: ["극복", "빌려온 시간", "아무도 버려두지 않아", "대 히트", "고요한 시선", "경량화", "약탈자의 본능", "작은 사냥감", "굳건한 의지", "노련함", "통찰력", "판돈 올리기", "기술자", "신경 쓰지 마", "나와 함께 춤을", "들끓는 화", "독학자", "부수기", "갱생 지도", "연대", "침착", "행운", "필요하다면 무엇이든", "오보", "선견지명", "필사의 조치", "견고함", "판별", "힘찬 발버둥", "고속 승진", "자기 보호", "예지력", "호재: 그림자 미행", "교정 조치", "호재: 지수", "이너 포커스", "남은 출현", "지나친 열성", "잠재 에너지", "안개에 관해서", "빠른 포석", "친선 경기", "팀워크: 두 사람의 힘", "제멋대로", "팀워크: 단체 잠행", "분쟁 조정자", "탄생의 목적", "청소부", "돌연 중단", "무해함", "주의의무", "신속 대응", "도로 위에 삶", "고스트 노트", "집착의 대상", "홀로 남겨진 자", "정신 차려!", "약제학", "집념", "형사의 직감", "잠복 근무", "뒤집기", "재정비", "동료애", "새로운 활력", "함께라면 더 좋지", "시선 고정", "소울 가드", "피의 협정", "억압된 동맹", "고통 참기", "폭풍형 지뢰", "보호자 지도", "공감대 형성", "호재: 암흑 이론", "도청 장치", "반응성 치료", "낮은 관심", "새 것보다 낫다", "연기 파트너", "럭키 스타", "호재: 깨달음", "마감일", "자가 치료"],
     1: ["기도: 거미줄치기", "기도: 신뢰할 수 없는 까마귀", "미끈한 고기", "이런 일이 일어나다니", "유일한 생존자", "공작원"]
 };
 
@@ -269,8 +269,8 @@ const killerAddons = {
         { name: "체스말", file: "chessPiece.webp", rarity: "ultra_rare" }
     ],
     trapper: [
-        { name: "덧 설치용 장갑", file: "trapperGloves.webp", rarity: "common" },
-        { name: "보강된 덧", file: "paddedJaws.webp", rarity: "common" },
+        { name: "덫 설치용 장갑", file: "trapperGloves.webp", rarity: "common" },
+        { name: "보강된 덫", file: "paddedJaws.webp", rarity: "common" },
         { name: "임시방편 붕대", file: "makeshiftWrap.webp", rarity: "common" },
         { name: "곰 기름", file: "bearOil.webp", rarity: "common" },
         { name: "왁스 블럭", file: "waxBrick.webp", rarity: "uncommon" },
@@ -278,12 +278,12 @@ const killerAddons = {
         { name: "길어진 턱", file: "lengthenedJaws.webp", rarity: "uncommon" },
         { name: "커피 찌꺼기", file: "coffeeGrounds.webp", rarity: "uncommon" },
         { name: "4코일 스프링 키트", file: "4-CoilSpringKit.webp", rarity: "uncommon" },
-        { name: "덧 운반용 가방", file: "trapperBag.webp", rarity: "rare" },
+        { name: "덫 운반용 가방", file: "trapperBag.webp", rarity: "rare" },
         { name: "타르 병", file: "tarBottle.webp", rarity: "rare" },
         { name: "보조 코일", file: "secondaryCoil.webp", rarity: "rare" },
         { name: "녹슨 턱", file: "rustedJaws.webp", rarity: "rare" },
         { name: "고정용 공구", file: "fasteningTools.webp", rarity: "rare" },
-        { name: "덧 운반용 자루", file: "trapperSack.webp", rarity: "very_rare" },
+        { name: "덫 운반용 자루", file: "trapperSack.webp", rarity: "very_rare" },
         { name: "고탄력 스프링", file: "tensionSpring.webp", rarity: "very_rare" },
         { name: "매끄러운 코일", file: "oilyCoil.webp", rarity: "very_rare" },
         { name: "연마석", file: "honingStone.webp", rarity: "very_rare" },
@@ -473,7 +473,7 @@ const killerAddons = {
         { name: "양 그림 블럭", file: "sheepBlock.webp", rarity: "common" },
         { name: "평범한 갈퀴", file: "prototypeClaws.webp", rarity: "uncommon" },
         { name: "야외용 노끈", file: "outdoorRope.webp", rarity: "uncommon" },
-        { name: "넨시의 스케치", file: "nancysSketch.webp", rarity: "uncommon" },
+        { name: "낸시의 스케치", file: "nancysSketch.webp", rarity: "uncommon" },
         { name: "초록색 드레스", file: "greenDress.webp", rarity: "uncommon" },
         { name: "고양이 그림 블럭", file: "catBlock.webp", rarity: "uncommon" },
         { name: "유니콘 그림 블럭", file: "unicornBlock.webp", rarity: "rare" },
