@@ -51,7 +51,7 @@ if (typeof survivorPerkData !== 'undefined' && typeof survivorTiers !== 'undefin
 // 2. 초성 추출 및 데이터 전처리 엔진
 // ============================================================================
 function getCleanPerkName(name) {
-    const prefixes = ["주술: ", "재앙: ", "호재: ", "팀워크: ", "기도: "];
+    const prefixes = ["주술: ", "재앙: ", "재앙의 갈고리: ", "호재: ", "팀워크: ", "기도: "];
     let cleanName = name;
     for (let p of prefixes) {
         if (cleanName.startsWith(p)) {
