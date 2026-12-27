@@ -1028,7 +1028,7 @@ input[type=range] {
     transition: 0.3s;
 }
 
-body > .wrapper.mode-survivor input[type=range] {
+body > .wrapper.mode-survivor input[type=range]:not(:disabled) {
     accent-color: #4da6ff;
 }
 
